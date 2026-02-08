@@ -1,0 +1,16 @@
+.whatsapp-wrapper {
+    position: fixed;
+    bottom: 20px;
+    right: 37px;
+    z-index: 1;
+}
+@media (max-width: 767px) {
+  .whatsapp-wrapper {
+    bottom: 15px;
+    right: auto;
+  }
+  .img{
+    height: 50px;
+    width: 50px;
+  }
+}

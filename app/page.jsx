@@ -6,8 +6,10 @@ import Articles from './components/Articles/index';
 import FAQ from './components/FAQ/index';
 import Joinus from './components/Joinus/index';
 import WhatsApp from './components/WhatsApp';
+import TrustedBy from './components/TrustedBy';
 import ChatBot from './components/ChatBot';
 import Hero from './components/Hero';
+import CertifiedEngineers from './components/CertifiedEngineers';
 
 export default function Home() {
   return (
@@ -16,6 +18,8 @@ export default function Home() {
       <Aboutus />
       <Services />
       <Dedicated />
+      <TrustedBy />
+      <CertifiedEngineers />
       <Testimonials />
       <Articles />
       <FAQ />

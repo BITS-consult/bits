@@ -2,6 +2,7 @@
 
 import { Disclosure } from "@headlessui/react";
 import Link from "next/link";
+import Image from "next/image"; 
 import React from "react";
 import { Bars3Icon } from "@heroicons/react/24/outline";
 import Drawer from "./Drawer";
@@ -35,11 +36,15 @@ const Navbar = () => {
           <div className="relative flex min-h-[56px] sm:min-h-[72px] items-center">
             <div className="flex flex-1 items-center justify-between">
               <div className="flex flex-shrink-0 items-center">
-                <Link
-                  href="#banner-home"
-                  className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold text-black"
-                >
-                  BITS
+                <Link href="#banner-home">
+                  <Image
+                    src="/logo.png"
+                    alt="BITS Logo"
+                    width={160} 
+                    height={40}  
+                    className="object-contain"
+                    priority
+                  />
                 </Link>
               </div>
               <div className="hidden lg:flex items-center">

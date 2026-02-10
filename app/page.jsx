@@ -11,16 +11,17 @@ import ChatBot from './components/ChatBot';
 import Hero from './components/Hero';
 import CertifiedEngineers from './components/CertifiedEngineers';
 
+
 export default function Home() {
   return (
     <main>
       <Hero />
       <Aboutus />
       <Services />
-      <Dedicated />
-      <TrustedBy />
       <CertifiedEngineers />
+      <Dedicated />
       <Testimonials />
+      <TrustedBy />
       <Articles />
       <FAQ />
       <Joinus />

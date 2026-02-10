@@ -7,6 +7,7 @@ import { Analytics } from "@vercel/analytics/react"
 import { SpeedInsights } from "@vercel/speed-insights/next"
 
 
+
 const SITE_URL = 'https://bostoninfotechsolutions.com/';
 
 export const metadata = {
